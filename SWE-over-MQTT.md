@@ -43,3 +43,7 @@ This allows using wilcard to subcribe to the whole network.
 {producer_id}/{node_id}/foi
 {producer_id}/{node_id}/status
 ```
+
+
+#### What about topics for filtered streams?
+-> define rules for naming topics for filtered streams
